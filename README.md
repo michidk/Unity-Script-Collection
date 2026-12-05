@@ -44,6 +44,7 @@ Navigation:
 ## Movement & Animation
 * [Reaktion](https://github.com/keijiro/Reaktion) - audio reaction toolkit.
 * [DOTween](https://github.com/Demigiant/dotween) - tween engine.
+* [MeatMotion](https://github.com/Garume/MeatMotion) - tween library with seekable sequences.
 * [Camera Path Creator](https://assetstore.unity.com/packages/tools/camera/camera-path-creator-84074) - create complex camera paths.
 * [UnitySpritesAndBones](https://github.com/Banbury/UnitySpritesAndBones) - skeletal sprite animations.
 * [spine-unity](https://github.com/EsotericSoftware/spine-runtimes/tree/4.3/spine-unity) - import spine animations.
