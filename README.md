@@ -152,6 +152,7 @@ Navigation:
 * [NGUI Extensions](https://github.com/kimsama/Unity-NGUIExtension) - a few NGUI extensions.
 * [Webview CSharp](https://github.com/kimsama/unity3d-webview-csharp) - render websites.
 * [unity-debug-overlay](https://github.com/pandr/unity-debug-overlay) - a fast and (almost) garbage free debug overlay.
+* [Unity UI Exporter for Affinity](https://github.com/matbcontrol/affinity-ui-exporter) - imports Affinity designs as uGUI prefabs with live TextMesh Pro text.
 
 ## Post-Processing & Rendering
 * [kode80SSR](https://github.com/kode80/kode80SSR) - screen-space reflections.
