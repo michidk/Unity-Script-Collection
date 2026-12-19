@@ -95,6 +95,7 @@ Navigation:
 * [Deform](https://github.com/keenanwoodall/Deform) - a framework for deforming meshes in the editor and at runtime in Unity.
 * [2.5D Destruction](https://github.com/Nesh108/Unity-2.5D-Destruction) - breaks 2D sprites into 2.5D fragments.
 * [MetaBalls Liquids](https://github.com/Nesh108/Unity_MetaBalls_Liquids) - liquid simulation using MetaBalls.
+* [Humagen](https://github.com/kirill01212/humagen) - generates clothed, rigged humanoid characters from body measurements, in the editor or at runtime.
 
 ## Materials & Shading
 * [Ocean Community Next Gen](https://github.com/eliasts/Ocean_Community_Next_Gen) - water physics/shader.
