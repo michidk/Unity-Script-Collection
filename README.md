@@ -119,6 +119,7 @@ Navigation:
 * [PolyMesh](https://github.com/UnityPatterns/PolyMesh) - 2d shape editor.
 * [2D Extras](https://github.com/Unity-Technologies/2d-extras) - reusable 2d scripts (tilemaps, etc.).
 * [Vector Graphics Samples](https://github.com/Unity-Technologies/vector-graphics-samples) - samples of the Vector Graphics features to be used with Unity 2018.1 and newe.
+* [SpriteSheetGen Importer](https://github.com/terror668/unity-spritesheetgen-importer) - slices TexturePacker / Aseprite JSON sprite sheets into sub-sprites on import.
 
 ## Networking
 * [UNet Authoritative Networking](https://github.com/atrakeur/unity-unet-authoritative-networking) - authoritative networking implementation.
