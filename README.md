@@ -315,3 +315,4 @@ Navigation:
 * [Steam Microtransaction API Handler](https://github.com/jasielmacedo/steam-microtransaction-api/) - API for Steam In-Game Purchase with examples using Unity
 * [Trimmer](https://github.com/sttz/trimmer) - An editor, build and player configuration framework for Unity.
 * [Gamium](https://github.com/dogu-team/gamium) - Game test automation library, scripting the behavior of game users.
+* [SwarmPatch](https://github.com/lofnyy/swarmpatch) - self-updater for desktop builds, players download the changes from each other.
