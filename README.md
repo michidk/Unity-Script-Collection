@@ -203,6 +203,7 @@ Navigation:
 * [Immediate Window](https://docs.unity3d.com/Packages/com.unity.immediate-window@latest/index.html) -- Type code and get immediate feedback with object inspection like chrome console debugger.
 * [Consolation](https://github.com/mminer/consolation) - in-game debug console.
 * [Dev Console](https://github.com/kureysalp/Unity-Dev-Console) - drop-down developer console with self-registering typed commands.
+* [LogBrew Unity SDK](https://github.com/LogBrewCo/sdk/tree/main/unity/logbrew-unity) - error tracking, structured logging, and distributed tracing SDK for Unity.
 
 ## Editor
 ### Tools
